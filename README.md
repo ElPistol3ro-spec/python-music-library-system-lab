@@ -143,4 +143,11 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+# Music Library System
+- A python application that models indivdual songs and tracks global analytics across a music library.
 
+## Features
+* **Song Modelling**: Stores individual track details
+* **Global Song Counter**: Tracks the total number of `Song` instances created (`Song.count`).
+* **Unique Catalog Lists**: Maintains duplicate-free lists of all artists and genres
+* **Category Analytics**: Counts total songs per genre and per artist.
