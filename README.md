@@ -151,3 +151,5 @@ Before you submit your solution, you need to save your progress with git.
 * **Global Song Counter**: Tracks the total number of `Song` instances created (`Song.count`).
 * **Unique Catalog Lists**: Maintains duplicate-free lists of all artists and genres
 * **Category Analytics**: Counts total songs per genre and per artist.
+
+<img width="1026" height="393" alt="Screenshot From 2026-12-14 13-30-50" src="https://github.com/user-attachments/assets/88d1e1ff-5726-4953-9d2e-2a29c0e1c9a1" />
